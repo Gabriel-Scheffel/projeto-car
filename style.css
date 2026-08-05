@@ -172,12 +172,14 @@ tbody tr:hover {
     font-weight: 600;
 }
 
+/* Pode pular esse */
 .preco {
     font-family: monospace;
     font-size: 16px;
     text-align: right;
 }
 
+/* === Não precisa  do tfoot e th === */
 tfoot th, tfoot td {
     background-color: #1f2937;
     color: white;
@@ -186,13 +188,14 @@ tfoot th, tfoot td {
 
 tfoot th {
     text-align: right;
-    border-radius: 0 0 0 8px; /* Arredonda o canto inferior esquerdo */
+    border-radius: 0 0 0 8px;
 }
 
 tfoot td {
     text-align: right;
-    border-radius: 0 0 8px 0; /* Arredonda o canto inferior direito */
+    border-radius: 0 0 8px 0;
 }
+/* ================================== */
 
 section#mapa {
     background-color: var(--cinza-claro);
